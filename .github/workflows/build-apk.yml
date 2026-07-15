@@ -43,7 +43,7 @@ jobs:
 
       - name: Generate Capacitor Android files
         shell: pwsh
-        run: npx cap sync android --no-build
+        run: npx cap sync android
 
       - name: Build debug APK
         shell: pwsh
